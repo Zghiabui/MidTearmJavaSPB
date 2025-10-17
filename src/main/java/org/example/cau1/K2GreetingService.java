@@ -6,6 +6,6 @@ import org.springframework.stereotype.Component;
 public class K2GreetingService implements GreetingService {
     @Override
     public String getGreeting() {
-        return "Xin chào từ K2!";
+        return "Xin chào từ Kon me may!";
     }
 }
